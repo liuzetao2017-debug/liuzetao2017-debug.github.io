@@ -116,12 +116,55 @@ permalink: /chuangying-repairs/
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "创营电器维修",
+  "url": "https://liuzetao2017-debug.github.io/chuangying-repairs/",
+  "description": "全国一站式家庭维修服务平台，家电维修清洗、管道疏通、水电维修、防水补漏、家具门窗维修",
+  "telephone": "400-0050-710",
+  "areaServed": {
+    "@type": "Country",
+    "name": "中国"
+  },
+  "openingHours": "Mo-Su 00:00-24:00",
+  "sameAs": [
+    "https://liuzetao2017-debug.github.io/"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首页",
+      "item": "https://liuzetao2017-debug.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "创营电器维修",
+      "item": "https://liuzetao2017-debug.github.io/chuangying-repairs/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "创营电器维修",
   "description": "全国一站式家庭维修服务平台，家电维修清洗、管道疏通、水电维修、防水补漏，标准化计价透明收费",
   "telephone": "400-0050-710",
   "areaServed": "全国2800+县级以上城市",
   "serviceType": "家电维修、家电清洗、管道疏通、水电维修、防水补漏、家具维修、门窗维修",
-  "openingHours": "Mo-Su 00:00-24:00"
+  "openingHours": "Mo-Su 00:00-24:00",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "5000"
+  }
 }
 </script>

@@ -71,6 +71,17 @@ permalink: /chuangying-repairs/jiadian-weixiu/
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://liuzetao2017-debug.github.io/" },
+    { "@type": "ListItem", "position": 2, "name": "创营电器维修", "item": "https://liuzetao2017-debug.github.io/chuangying-repairs/" },
+    { "@type": "ListItem", "position": 3, "name": "家电维修", "item": "https://liuzetao2017-debug.github.io/chuangying-repairs/jiadian-weixiu/" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
   "@type": "Service",
   "name": "创营电器维修 - 家电维修",
   "description": "全国一站式家电维修服务，空调/冰箱/洗衣机/电视等全品类",
