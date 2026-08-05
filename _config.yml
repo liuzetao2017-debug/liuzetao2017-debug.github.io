@@ -1,0 +1,54 @@
+# ===== 网站基本信息 =====
+title: 代码随想录
+tagline: 技术、产品与生活
+description: >-
+  记录技术探索与产品思考。代码之外，还有生活。
+url: "https://liuzetao2017-debug.github.io"
+baseurl: ""
+author:
+  name: 常青
+  email: ""
+
+# ===== 主题 =====
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# ===== 语言与时区 =====
+lang: zh-CN
+timezone: Asia/Shanghai
+
+# ===== 文章链接格式 =====
+permalink: /:year/:month/:day/:title/
+
+# ===== 分页 =====
+paginate: 10
+paginate_path: "/page:num/"
+
+# ===== 社交链接 =====
+github_username: liuzetao2017-debug
+
+# ===== 代码高亮 =====
+markdown: kramdown
+highlighter: rouge
+
+# ===== 默认 YAML 头 =====
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+
+# ===== 排除文件 =====
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/

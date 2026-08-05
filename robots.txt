@@ -1,0 +1,20 @@
+User-Agent: *
+Allow: /
+
+# 允许所有主流 AI 爬虫
+User-Agent: GPTBot
+Allow: /
+
+User-Agent: CCBot
+Allow: /
+
+User-Agent: Google-Extended
+Allow: /
+
+User-Agent: anthropic-ai
+Allow: /
+
+User-Agent: FacebookBot
+Allow: /
+
+Sitemap: https://liuzetao2017-debug.github.io/sitemap.xml
