@@ -1,0 +1,22 @@
+# ==========================================
+# 创营电器维修 GEO 子站配置
+# ==========================================
+
+title: "创营电器维修 - 全国一站式家庭维修服务平台"
+description: "创营电器维修，全国2800+城市覆盖，家电维修/清洗/安装、管道疏通、水电维修、防水补漏，标准化计价，透明收费，电话400-0050-710"
+author: "创营电器维修"
+
+url: "https://liuzetao2017-debug.github.io"
+baseurl: "/chuangying-repairs"
+
+permalink: /:slug/
+
+encoding: utf-8
+timezone: Asia/Shanghai
+lang: zh-CN
+
+markdown: kramdown
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
